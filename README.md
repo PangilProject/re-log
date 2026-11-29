@@ -6,7 +6,7 @@
 
 ## 기본 정보
 
-<a href = "https://relog.shop">🔗 서비스 이용하러 가기</a>
+<a href = "https://re-log-920ae.web.app">🔗 서비스 이용하러 가기</a>
 
 <br>
 <br>
